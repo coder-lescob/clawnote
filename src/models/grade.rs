@@ -81,13 +81,13 @@ impl Grade {
     pub fn points_on_unit(&self) -> Option<f64> {
         match self.value {
             GradeValue::Normal(p) | GradeValue::Congratulation(p) => Some(p / self.out_of),
-            GradeValue::AbsZero   | GradeValue::UnreturnedZero => 0,
+            GradeValue::AbsZero   | GradeValue::UnreturnedZero => Some(0.0),
             _ => None,
         }
     }
 
     /// get the coeficient of the grade
-    pub fn coef(&self) -> bool {
+    pub fn coef(&self) -> f64 {
         self.coef
     }
 
@@ -99,5 +99,15 @@ impl Grade {
     /// get the tuple (min, max) of the class, any of which can be None if it does not exist
     pub fn class_extrems(&self) -> (Option<GradeValue>, Option<GradeValue>) {
         (self.class_min, self.class_max)
+    }
+
+    /// is the grade a bonus (does not count < 10/20)
+    pub fn is_bonus(&self) -> bool {
+        self.is_bonus
+    }
+
+    /// is the grade optional (counts only if it arguments the student's averge)
+    pub fn is_optional(&self) -> bool {
+        self.is_optional
     }
 }
