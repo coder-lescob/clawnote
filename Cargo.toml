@@ -1,6 +1,7 @@
 [package]
 name = "clawnote"
 description = "`Clawnote` a safe pronote api written in rust."
+authors = ["coder-lescob"]
 version = "0.1.0"
 edition = "2024"
 
