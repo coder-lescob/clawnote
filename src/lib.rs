@@ -1,4 +1,4 @@
-//! `Clawnote` a pronote safe api written in rust.
+//! `Clawnote` a safe pronote api written in rust.
 //! It has no link whatsoever with `INDEX EDUCATION` and `PRONOTE`
 //! since it is an independent and open-source project.
 //!
