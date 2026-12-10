@@ -43,28 +43,28 @@ pub enum GradeValue {
 #[derive(Debug)]
 pub struct Grade {
 
-    // the value of the grade
+    /// the value of the grade
     value : GradeValue,
 
-    // the usual max value of the grade
+    /// the usual max value of the grade
     out_of: f64,
     
     /// the averge of the class on this grade
     class_averge: Option<GradeValue>,
 
-    // the minimum of the class
+    /// the minimum of the class
     class_min   : Option<GradeValue>,
 
-    // the maximum of the class
+    /// the maximum of the class
     class_max   : Option<GradeValue>,
     
-    // the coeficient of the grade
+    /// the coeficient of the grade
     coef: f64,
     
     /// is this grade a bonus? (counts if only >10 points)
     is_bonus: bool,
 
-    // is this grade optional? (counts if it increases averge)
+    /// is this grade optional? (counts if it increases averge)
     is_optional: bool,
 }
 
